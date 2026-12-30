@@ -1,0 +1,37 @@
+SMART FOOD RECOMMENDATION SYSTEM
+Python Project Report
+
+1. Introduction
+The Smart Food Recommendation System is a Python-based desktop application. It helps users find food options according to their food type, meal preference, budget, spice level and available time.
+
+2. Objective
+The main objective is to make food selection easier by filtering a list of food items according to the user's choices.
+
+3. Technologies Used
+- Programming Language: Python
+- GUI: Tkinter
+- IDE: Visual Studio Code
+- Concepts: Variables, lists, dictionaries, functions, loops and conditional statements.
+
+4. Main Features
+- Vegetarian and Non-Vegetarian selection.
+- Breakfast, Lunch, Dinner and Snack categories.
+- Low, Medium and High budget filters.
+- Mild, Medium and Hot spice filters.
+- Maximum preparation-time filter.
+- Display of matching food recommendations.
+
+5. Working
+First, the user selects preferences from the drop-down menus. When the user clicks the Find My Food button, the program checks the food list. It compares each food item's details with the selected filters. Only matching food items are displayed with their descriptions and preparation time.
+
+6. Advantages
+- Easy to use.
+- Saves time when choosing a meal.
+- Beginner-friendly Python code.
+- Can be expanded with more food items and filters.
+
+7. Future Scope
+The project can be improved by adding calorie information, allergies, nutrition details, a database, user accounts and machine-learning-based recommendations.
+
+8. Conclusion
+The Smart Food Recommendation System demonstrates how Python can be used to create a simple and useful application. It uses basic programming concepts and a Tkinter graphical interface to recommend food based on user preferences.
